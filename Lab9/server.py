@@ -15,7 +15,7 @@ import numpy as np
 from flask import Flask, jsonify, request
 from ultralytics import YOLO
 
-MODEL_PATH = "yolo26n.pt"  # Lab9-1 用預訓練模型；Lab9-3 改成自己訓練的 "best.pt"
+MODEL_PATH = "best.pt"  # Lab9-1 用預訓練模型；Lab9-3 改成自己訓練的 "best.pt"
 IMGSZ = 320  # 要跟 Colab 訓練時的 imgsz 一樣
 CONF = 0.5  # 信心分數低於這個值的結果不要
 

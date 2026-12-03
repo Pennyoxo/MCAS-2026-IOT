@@ -14,7 +14,7 @@ import time
 import cv2
 import requests
 
-PI_IP = "192.168.x.x"  # 改成你的樹莓派 IP（在樹莓派輸入 hostname -I 查詢）
+PI_IP = "172.20.10.2"  # 改成你的樹莓派 IP（在樹莓派輸入 hostname -I 查詢）
 URL = f"http://{PI_IP}:5000/detect"
 
 # Windows 用 DirectShow 開鏡頭比較快
